@@ -1,0 +1,39 @@
+.Form {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.Form input {
+    margin: 10px;
+    width: 100%;
+    max-width: 420px;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    transition: box-shadow .15s ease, border-color .15s ease;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.submit-btn {
+    margin-top: 20px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #d6efd9, #283b28);
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.7rem 1.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    border: 1px solid #191818;
+}
+
+.submit-btn:hover {
+    opacity: 0.8;
+}
