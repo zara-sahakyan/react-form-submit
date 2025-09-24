@@ -54,6 +54,7 @@ function App() {
 				userData={userData}
 				handlerDelete={handlerDelete}
 				handlerEdit={handlerEdit}
+				handlerSubmit={handlerSubmit}
 			/>
 		</div>
 	);

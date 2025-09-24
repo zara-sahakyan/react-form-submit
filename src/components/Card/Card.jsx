@@ -1,12 +1,12 @@
 import Form from '../Form/Form';
 import './Card.css';
 
-function Card({userData, handlerDelete, handlerEdit}) {
+function Card({userData, handlerDelete, handlerEdit, handlerSubmit}) {
   return (
     <div className="Card-users">
-      {userData.map ((user, index) => {
+      {userData.map (user => {
         return user.isEditing
-          ? <form className="Form newForm">
+          ? <form className="Form newForm" onSubmit={handlerSubmit}>
               <input type="text" placeholder="first name" />
               <input type="text" placeholder="last name" />
               <input type="text" placeholder="age" />
